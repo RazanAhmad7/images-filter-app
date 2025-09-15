@@ -1,0 +1,15 @@
+{
+  "app.title": "PicTweak",
+  "home.noImage": "No image selected",
+  "home.tip": "Tip: Pick or capture an image, then apply filters.",
+  "home.gallery": "Gallery",
+  "home.camera": "Camera",
+  "home.addFilters": "Add Filters",
+  "filters.title": "Select a filter",
+  "history.title": "History",
+  "history.empty": "No history yet",
+  "history.itemTitle": "Edited Photo {index}",
+  "theme.light": "Light mode",
+  "theme.dark": "Dark mode",
+  "lang.toggle": "Language"
+}

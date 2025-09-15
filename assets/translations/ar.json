@@ -1,0 +1,15 @@
+{
+  "app.title": "بيك تويك",
+  "home.noImage": "لا توجد صورة",
+  "home.tip": "نصيحة: اختر أو التقط صورة ثم طبّق الفلاتر.",
+  "home.gallery": "المعرض",
+  "home.camera": "الكاميرا",
+  "home.addFilters": "إضافة فلاتر",
+  "filters.title": "اختر فلترًا",
+  "history.title": "السجل",
+  "history.empty": "لا يوجد سجل بعد",
+  "history.itemTitle": "صورة معدلة {index}",
+  "theme.light": "الوضع الفاتح",
+  "theme.dark": "الوضع الداكن",
+  "lang.toggle": "اللغة"
+}
